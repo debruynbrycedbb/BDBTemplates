@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c97b84"/><stop offset="1" stop-color="#f3d1c2"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff0e6" stop-opacity=".95"/><stop offset=".25" stop-color="#fff0e6" stop-opacity=".55"/><stop offset="1" stop-color="#fff0e6" stop-opacity="0"/></radialGradient>
+<linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d1c2" stop-opacity="0"/><stop offset="1" stop-color="#f3d1c2" stop-opacity=".35"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="564" cy="260" r="211" fill="url(#glow)"/>
+<circle cx="564" cy="260" r="34" fill="#fff0e6" opacity=".9"/>
+<polygon points="0,800 0,294 176,423 345,289 467,414 544,220 685,407 865,344 1003,448 1165,379 1305,449 1426,253 1559,412 1200,800" fill="#a05a62"/>
+<rect y="211" width="1200" height="240" fill="url(#haze)"/>
+<polygon points="0,800 0,391 118,499 195,362 306,529 421,435 570,520 654,387 799,536 884,396 1008,515 1064,356 1175,504 1225,434 1362,535 1200,800" fill="#7a3f4a"/>
+<polygon points="0,800 0,502 203,586 291,507 464,610 587,504 812,607 950,515 1094,622 1178,570 1305,596 1410,523 1556,593 1200,800" fill="#4e2630"/>
+<text x="30.400000000000002" y="769.6" font-family="Menlo, Consolas, monospace" font-size="19" letter-spacing="4.8" fill="#fff" fill-opacity=".78">YOUR PHOTO 08</text>
+</svg>

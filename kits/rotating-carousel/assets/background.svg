@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1200" viewBox="0 0 2000 1200">
+  <!-- Placeholder background: swap in your own photo (assets/background.jpg) and change the path in css/style.css -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2b2d"/><stop offset=".55" stop-color="#6d6f72"/><stop offset="1" stop-color="#b9bab8"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9e9e6"/><stop offset="1" stop-color="#9a9b99"/>
+    </linearGradient>
+  </defs>
+  <rect width="2000" height="1200" fill="url(#sky)"/>
+  <polygon fill="#8e908f" points="0,1200 0,760 180,610 300,690 470,500 620,640 760,560 900,700 1080,470 1250,650 1400,560 1560,690 1720,520 1880,640 2000,580 2000,1200"/>
+  <polygon fill="url(#snow)" points="0,1200 0,860 140,760 260,820 420,640 560,780 700,700 860,840 1010,620 1160,800 1320,700 1480,830 1640,660 1800,800 2000,720 2000,1200"/>
+  <polygon fill="#5f615f" points="0,1200 0,980 220,900 420,960 640,880 860,990 1080,900 1300,980 1520,910 1760,990 2000,930 2000,1200"/>
+  <polygon fill="#3c3d3c" points="0,1200 0,1080 300,1040 620,1090 940,1030 1260,1090 1580,1040 2000,1090 2000,1200"/>
+</svg>

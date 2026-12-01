@@ -1,0 +1,272 @@
+[
+ {
+  "id": "lisbon",
+  "name": "Lisbon",
+  "country": "Portugal",
+  "lat": 38.72,
+  "lng": -9.14,
+  "description": "[One or two lines about what you photographed here.]",
+  "photos": [
+   {
+    "src": "photos/photo-01.svg",
+    "w": 1280,
+    "h": 720,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, dawn colours"
+   },
+   {
+    "src": "photos/photo-02.svg",
+    "w": 800,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, fog colours"
+   },
+   {
+    "src": "photos/photo-03.svg",
+    "w": 800,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, teal colours"
+   },
+   {
+    "src": "photos/photo-04.svg",
+    "w": 1000,
+    "h": 1000,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, desert colours"
+   },
+   {
+    "src": "photos/photo-05.svg",
+    "w": 1200,
+    "h": 900,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, night colours"
+   }
+  ]
+ },
+ {
+  "id": "reykjavik",
+  "name": "Reykjavík",
+  "country": "Iceland",
+  "lat": 64.15,
+  "lng": -21.94,
+  "description": "[One or two lines about what you photographed here.]",
+  "photos": [
+   {
+    "src": "photos/photo-06.svg",
+    "w": 960,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, coast colours"
+   },
+   {
+    "src": "photos/photo-07.svg",
+    "w": 1200,
+    "h": 800,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, forest colours"
+   },
+   {
+    "src": "photos/photo-08.svg",
+    "w": 1200,
+    "h": 800,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, rose colours"
+   },
+   {
+    "src": "photos/photo-09.svg",
+    "w": 1280,
+    "h": 720,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, dawn colours"
+   },
+   {
+    "src": "photos/photo-10.svg",
+    "w": 800,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, fog colours"
+   }
+  ]
+ },
+ {
+  "id": "kyoto",
+  "name": "Kyoto",
+  "country": "Japan",
+  "lat": 35.01,
+  "lng": 135.77,
+  "description": "[One or two lines about what you photographed here.]",
+  "photos": [
+   {
+    "src": "photos/photo-11.svg",
+    "w": 800,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, teal colours"
+   },
+   {
+    "src": "photos/photo-12.svg",
+    "w": 1000,
+    "h": 1000,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, desert colours"
+   },
+   {
+    "src": "photos/photo-13.svg",
+    "w": 1200,
+    "h": 900,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, night colours"
+   },
+   {
+    "src": "photos/photo-14.svg",
+    "w": 960,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, coast colours"
+   },
+   {
+    "src": "photos/photo-15.svg",
+    "w": 1200,
+    "h": 800,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, forest colours"
+   }
+  ]
+ },
+ {
+  "id": "cape-town",
+  "name": "Cape Town",
+  "country": "South Africa",
+  "lat": -33.92,
+  "lng": 18.42,
+  "description": "[One or two lines about what you photographed here.]",
+  "photos": [
+   {
+    "src": "photos/photo-16.svg",
+    "w": 1200,
+    "h": 800,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, rose colours"
+   },
+   {
+    "src": "photos/photo-01.svg",
+    "w": 1280,
+    "h": 720,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, dawn colours"
+   },
+   {
+    "src": "photos/photo-02.svg",
+    "w": 800,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, fog colours"
+   },
+   {
+    "src": "photos/photo-03.svg",
+    "w": 800,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, teal colours"
+   },
+   {
+    "src": "photos/photo-04.svg",
+    "w": 1000,
+    "h": 1000,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, desert colours"
+   }
+  ]
+ },
+ {
+  "id": "new-york",
+  "name": "New York",
+  "country": "United States",
+  "lat": 40.71,
+  "lng": -74.01,
+  "description": "[One or two lines about what you photographed here.]",
+  "photos": [
+   {
+    "src": "photos/photo-05.svg",
+    "w": 1200,
+    "h": 900,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, night colours"
+   },
+   {
+    "src": "photos/photo-06.svg",
+    "w": 960,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, coast colours"
+   },
+   {
+    "src": "photos/photo-07.svg",
+    "w": 1200,
+    "h": 800,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, forest colours"
+   },
+   {
+    "src": "photos/photo-08.svg",
+    "w": 1200,
+    "h": 800,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, rose colours"
+   },
+   {
+    "src": "photos/photo-09.svg",
+    "w": 1280,
+    "h": 720,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, dawn colours"
+   }
+  ]
+ },
+ {
+  "id": "sydney",
+  "name": "Sydney",
+  "country": "Australia",
+  "lat": -33.87,
+  "lng": 151.21,
+  "description": "[One or two lines about what you photographed here.]",
+  "photos": [
+   {
+    "src": "photos/photo-10.svg",
+    "w": 800,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, fog colours"
+   },
+   {
+    "src": "photos/photo-11.svg",
+    "w": 800,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, teal colours"
+   },
+   {
+    "src": "photos/photo-12.svg",
+    "w": 1000,
+    "h": 1000,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, desert colours"
+   },
+   {
+    "src": "photos/photo-13.svg",
+    "w": 1200,
+    "h": 900,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, night colours"
+   },
+   {
+    "src": "photos/photo-14.svg",
+    "w": 960,
+    "h": 1200,
+    "title": "[Photo title]",
+    "alt": "Placeholder landscape, coast colours"
+   }
+  ]
+ }
+]

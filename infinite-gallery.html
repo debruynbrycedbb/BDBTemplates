@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Infinite Gallery · Site Kits · Bryce de Bruyn</title>
+  <meta name="description" content="Try Infinite Gallery, an endless 3d space of floating photos, right in the page, then download a clean kit to rebuild it with your own AI.">
+  <meta name="theme-color" content="#08090b">
+  <meta property="og:title" content="Infinite Gallery · Site Kits · Bryce de Bruyn">
+  <meta property="og:description" content="Try Infinite Gallery, an endless 3d space of floating photos, right in the page, then download a clean kit to rebuild it with your own AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/shots/photography-globe.jpg">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <div class="lens" aria-hidden="true"><canvas class="bokeh" data-bokeh></canvas></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hud">
+    <a class="hud__name" href="index.html">Bryce de Bruyn <b>· Site Kits</b></a>
+    <p class="hud__readout" aria-hidden="true"><span data-readout-dist>0.35 m</span><span class="hud__sep">·</span><span data-readout-f>f/1.4</span></p>
+    <nav class="hud__nav" aria-label="Main">
+      <a class="hud__link" href="index.html">Sites</a>
+      <a class="hud__link" href="kits.html">Kits</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <p class="kicker">03 · three.js · ∞</p>
+      <h1 class="page-head__title">Infinite<br><span class="outline">Gallery.</span></h1>
+      <p class="page-head__lede">Photos float in a black space that never ends. Drag to look around, scroll or pinch to fly deeper, and click any photo to open it.</p>
+    </header>
+
+    <section class="viewer" aria-label="Infinite Gallery, live" data-viewer>
+      <div class="frame" data-focus>
+        <div class="frame__glass">
+          <iframe src="https://debruynbrycedbb.github.io/Infinite-Gallery/" title="Infinite Gallery, the live site" loading="lazy" allow="fullscreen" allowfullscreen data-frame></iframe>
+          <button class="viewer__veil" type="button" data-veil>
+            <img src="assets/shots/infinite-gallery.jpg?v=2" alt="" width="1200" height="750">
+            <span data-veil-label>Focusing…</span>
+          </button>
+        </div>
+        <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="viewer__bar">
+        <p class="eng viewer__status" data-status>Loading the live site</p>
+        <div class="buttons">
+          <button class="button" type="button" data-fullscreen hidden>Full screen</button>
+          <a class="button button--solid" href="https://debruynbrycedbb.github.io/Infinite-Gallery/" target="_blank" rel="noopener">Open in a new tab ↗</a>
+        </div>
+      </div>
+      <p class="viewer__note">Live from <span>debruynbrycedbb.github.io</span>. If it stays blank, open it in a new tab.</p>
+    </section>
+
+    <section class="section about" aria-label="About Infinite Gallery">
+      <div>
+        <p class="kicker">What it does</p>
+        <ul><li><b>Endless, but it stays put</b>Space is cut into cubes and each cube always gets the same photos, so you can fly forever and come back to the same spot.</li><li><b>Only what you see</b>Only the part of space in front of the camera is built, so it stays fast.</li><li><b>Out of the dark</b>Far photos are dim and fade in as you get closer, then fade out as they pass you.</li><li><b>Mouse, touch or keys</b>Drag, scroll, pinch, or use the arrow keys and W and S.</li></ul>
+        <p class="kicker" style="margin-top:48px">How I built it</p>
+        <ul><li><b>3D</b>three.js with rounded photo cards drawn in a shader</li><li><b>Layout</b>a seeded random generator, so the space is the same on every visit</li><li><b>Code</b>plain HTML, CSS and JavaScript, no build step</li><li><b>Hosting</b>GitHub Pages</li></ul>
+      </div>
+      <aside class="kitcard" aria-labelledby="kit-title">
+        <p class="kicker">The clean kit</p>
+        <h2 id="kit-title">Rebuild Infinite Gallery</h2>
+        <p>The endless photo space, the fly-in, the controls and the photo viewer. With placeholder photos, a ready-made prompt and a step-by-step guide.</p>
+        <p>The kit is the same code as my site, with placeholder photos instead of mine.</p>
+        <div class="buttons"><a class="button button--yellow" href="kits.html#infinite-gallery">Get the kit</a></div>
+      </aside>
+    </section>
+
+    <nav class="section pager" aria-label="Other sites" style="padding-top:0">
+      <a href="rotating-carousel.html"><span class="eng">← Previous</span><span>Rotating Carousel</span></a>
+      <a href="photography-globe.html"><span class="eng">Next →</span><span>Photography Globe</span></a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <p class="eng">Bryce de Bruyn · Barcelona</p>
+    <div class="foot__links">
+      <!-- [TikTok link: add your profile URL here] -->
+      <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
+      <a class="textlink" href="kits.html">Download a kit</a>
+    </div>
+  </footer>
+
+  <script src="js/lens.js?v=2"></script>
+  <script src="js/viewer.js?v=2"></script>
+</body>
+</html>

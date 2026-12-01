@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Photography Globe · Site Kits · Bryce de Bruyn</title>
+  <meta name="description" content="Try Photography Globe, photography portfolio on a 3d earth, right in the page, then download a clean kit to rebuild it with your own AI.">
+  <meta name="theme-color" content="#08090b">
+  <meta property="og:title" content="Photography Globe · Site Kits · Bryce de Bruyn">
+  <meta property="og:description" content="Try Photography Globe, photography portfolio on a 3d earth, right in the page, then download a clean kit to rebuild it with your own AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/shots/photography-globe.jpg">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <div class="lens" aria-hidden="true"><canvas class="bokeh" data-bokeh></canvas></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hud">
+    <a class="hud__name" href="index.html">Bryce de Bruyn <b>· Site Kits</b></a>
+    <p class="hud__readout" aria-hidden="true"><span data-readout-dist>0.35 m</span><span class="hud__sep">·</span><span data-readout-f>f/1.4</span></p>
+    <nav class="hud__nav" aria-label="Main">
+      <a class="hud__link" href="index.html">Sites</a>
+      <a class="hud__link" href="kits.html">Kits</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <p class="kicker">01 · three.js · 0.8 m</p>
+      <h1 class="page-head__title">Photography<br><span class="outline">Globe.</span></h1>
+      <p class="page-head__lede">My travel photos pinned to a spinning globe. Pick a place and the camera flies down through the clouds into its gallery, while day and night follow the real Sun.</p>
+    </header>
+
+    <section class="viewer" aria-label="Photography Globe, live" data-viewer>
+      <div class="frame" data-focus>
+        <div class="frame__glass">
+          <iframe src="https://bdbphotography.site/" title="Photography Globe, the live site" loading="lazy" allow="fullscreen" allowfullscreen data-frame></iframe>
+          <button class="viewer__veil" type="button" data-veil>
+            <img src="assets/shots/photography-globe.jpg?v=2" alt="" width="800" height="500">
+            <span data-veil-label>Focusing…</span>
+          </button>
+        </div>
+        <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="viewer__bar">
+        <p class="eng viewer__status" data-status>Loading the live site</p>
+        <div class="buttons">
+          <button class="button" type="button" data-fullscreen hidden>Full screen</button>
+          <a class="button button--solid" href="https://bdbphotography.site/" target="_blank" rel="noopener">Open in a new tab ↗</a>
+        </div>
+      </div>
+      <p class="viewer__note">Live from <span>bdbphotography.site</span>. If it stays blank, open it in a new tab.</p>
+    </section>
+
+    <section class="section about" aria-label="About Photography Globe">
+      <div>
+        <p class="kicker">What it does</p>
+        <ul><li><b>Spin the Earth</b>Drag to turn the globe, scroll or pinch to zoom in.</li><li><b>Fly down to a place</b>Every place is a glowing marker. Click one and the camera dives through the clouds into its gallery.</li><li><b>Real day and night</b>The lit side of the globe follows where the Sun is right now, and city lights come on at night.</li><li><b>A live space station</b>The ISS is drawn where it really is, with its path around the Earth.</li></ul>
+        <p class="kicker" style="margin-top:48px">How I built it</p>
+        <ul><li><b>3D</b>three.js with hand-written shaders for the Earth, clouds and stars</li><li><b>Motion</b>GSAP for the camera flights</li><li><b>Pages</b>Astro, so every place also has its own page</li><li><b>Hosting</b>GitHub Pages, built automatically on every change</li></ul>
+      </div>
+      <aside class="kitcard" aria-labelledby="kit-title">
+        <p class="kicker">The clean kit</p>
+        <h2 id="kit-title">Rebuild Photography Globe</h2>
+        <p>A spinning globe with your places, a fly-down gallery for each, and real day and night. With placeholder photos, a ready-made prompt and a step-by-step guide.</p>
+        <p>The kit is a lighter version in plain HTML, CSS and JavaScript with no build step. It keeps the globe, day and night, the markers, the flight down and the galleries, and leaves out the space station and the separate page per place.</p>
+        <div class="buttons"><a class="button button--yellow" href="kits.html#photo-globe">Get the kit</a></div>
+      </aside>
+    </section>
+
+    <nav class="section pager" aria-label="Other sites" style="padding-top:0">
+      <a href="infinite-gallery.html"><span class="eng">← Previous</span><span>Infinite Gallery</span></a>
+      <a href="rotating-carousel.html"><span class="eng">Next →</span><span>Rotating Carousel</span></a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <p class="eng">Bryce de Bruyn · Barcelona</p>
+    <div class="foot__links">
+      <!-- [TikTok link: add your profile URL here] -->
+      <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
+      <a class="textlink" href="kits.html">Download a kit</a>
+    </div>
+  </footer>
+
+  <script src="js/lens.js?v=2"></script>
+  <script src="js/viewer.js?v=2"></script>
+</body>
+</html>

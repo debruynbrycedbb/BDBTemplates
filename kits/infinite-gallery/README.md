@@ -1,0 +1,67 @@
+# Infinite Gallery: starter kit
+
+An endless 3D space of photos floating in the dark. Visitors drag to look around, scroll or pinch to fly deeper, and click a photo to open it.
+
+This is a clean starter kit: the working code with placeholder images and placeholder text. There are no personal photos, no analytics and no tracking in it. Make it yours with your own photos, words and colours, by hand or with any AI assistant (see `PROMPT.md`).
+
+## What's in the folder
+
+```
+index.html        the page and its text
+css/style.css     colours, fonts, the buttons and the photo viewer
+js/gallery.js     the endless 3D space (three.js) and the controls
+photos.json       your photos
+photos/           placeholder images: swap these for your own
+README.md         this file
+PROMPT.md         ready-made prompts to paste into your AI
+```
+
+## See it on your computer
+
+The page loads `photos.json`, so it needs a small local web server (double-clicking `index.html` won't load the photos).
+
+1. Open the Terminal (Mac) or PowerShell (Windows) in this folder.
+2. Type `python3 -m http.server 8000` and press Enter (on Windows: `python -m http.server 8000`).
+3. Open http://localhost:8000 in your browser.
+
+Using VS Code? The "Live Server" extension does the same with one click.
+
+## Swap in your photos
+
+1. Put your photos in `photos/`. JPG works best: about 2000px on the long side, and remove the location data (GPS) first if you don't want to share where you live.
+2. List them in `photos.json`.
+3. Change "Your Name" and the "Y/N" mark in `index.html` to your own name.
+
+Each photo in `photos.json` looks like this:
+
+```json
+{ "src": "photos/my-photo.jpg", "title": "Night market", "place": "Taipei, Taiwan", "alt": "Lanterns over a busy street", "link": "" }
+```
+
+- `title` and `place` show when a photo is opened; `alt` describes it for screen readers.
+- `link` is optional: fill it in to show a "Read more" link under the opened photo.
+- `w` and `h` (width and height) are optional; the kit measures photos that don't have them.
+- With many photos, make smaller copies (about 512px) for the floating cards and point `textureFor` in `js/gallery.js` at them; the full size is used when a photo is opened.
+
+After changing photos on a live site, bump the `V` number at the top of the JavaScript file and the `?v=` numbers in `index.html`, so visitors' browsers fetch the new files.
+
+## Settings you can change
+
+At the top of `js/gallery.js`: `CHUNK` (spacing), `PER_CHUNK` (how many photos), `FAR` (how far you can see), `NEAR_FADE`.
+
+## Put it online for free (GitHub Pages)
+
+1. Make a free account at github.com and create a new **public** repository.
+2. Upload everything in this folder (Add file → Upload files), then Commit.
+3. Go to Settings → Pages → "Deploy from a branch" → `main` and `/ (root)` → Save.
+4. After a minute or two your site is live at `https://<your-username>.github.io/<repository-name>/`.
+
+## Credits
+
+- [three.js](https://threejs.org) (MIT licence), loaded from jsDelivr.
+- Fonts: Archivo and Manrope from Google Fonts (SIL Open Font Licence).
+- Placeholder images in `photos/`: simple drawings made for this kit. Replace them.
+
+## Licence
+
+[Licence for this kit — to be decided]

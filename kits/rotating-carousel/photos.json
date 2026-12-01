@@ -1,0 +1,146 @@
+[
+ {
+  "src": "photos/photo-01.svg",
+  "w": 1280,
+  "h": 720,
+  "title": "[Photo title 01]",
+  "alt": "Placeholder landscape, dawn colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-02.svg",
+  "w": 800,
+  "h": 1200,
+  "title": "[Photo title 02]",
+  "alt": "Placeholder landscape, fog colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-03.svg",
+  "w": 800,
+  "h": 1200,
+  "title": "[Photo title 03]",
+  "alt": "Placeholder landscape, teal colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-04.svg",
+  "w": 1000,
+  "h": 1000,
+  "title": "[Photo title 04]",
+  "alt": "Placeholder landscape, desert colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-05.svg",
+  "w": 1200,
+  "h": 900,
+  "title": "[Photo title 05]",
+  "alt": "Placeholder landscape, night colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-06.svg",
+  "w": 960,
+  "h": 1200,
+  "title": "[Photo title 06]",
+  "alt": "Placeholder landscape, coast colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-07.svg",
+  "w": 1200,
+  "h": 800,
+  "title": "[Photo title 07]",
+  "alt": "Placeholder landscape, forest colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-08.svg",
+  "w": 1200,
+  "h": 800,
+  "title": "[Photo title 08]",
+  "alt": "Placeholder landscape, rose colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-09.svg",
+  "w": 1280,
+  "h": 720,
+  "title": "[Photo title 09]",
+  "alt": "Placeholder landscape, dawn colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-10.svg",
+  "w": 800,
+  "h": 1200,
+  "title": "[Photo title 10]",
+  "alt": "Placeholder landscape, fog colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-11.svg",
+  "w": 800,
+  "h": 1200,
+  "title": "[Photo title 11]",
+  "alt": "Placeholder landscape, teal colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-12.svg",
+  "w": 1000,
+  "h": 1000,
+  "title": "[Photo title 12]",
+  "alt": "Placeholder landscape, desert colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-13.svg",
+  "w": 1200,
+  "h": 900,
+  "title": "[Photo title 13]",
+  "alt": "Placeholder landscape, night colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-14.svg",
+  "w": 960,
+  "h": 1200,
+  "title": "[Photo title 14]",
+  "alt": "Placeholder landscape, coast colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-15.svg",
+  "w": 1200,
+  "h": 800,
+  "title": "[Photo title 15]",
+  "alt": "Placeholder landscape, forest colours",
+  "place": "[Place, Country]",
+  "link": ""
+ },
+ {
+  "src": "photos/photo-16.svg",
+  "w": 1200,
+  "h": 800,
+  "title": "[Photo title 16]",
+  "alt": "Placeholder landscape, rose colours",
+  "place": "[Place, Country]",
+  "link": ""
+ }
+]

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CHANGE ME: your site's name and a one-line description -->
+  <title>The Gallery · Your Name</title>
+  <meta name="description" content="Photographs on a curved wall that turns slowly. Drag to turn it, click a photo to see it large.">
+  <meta name="theme-color" content="#3a3a3a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <div class="room" aria-hidden="true"></div>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <!-- CHANGE ME: your initials or name, and where it links to -->
+    <a class="brand" href="./" aria-label="Your Name: back to the start">Y<span>·</span>N</a>
+    <h1 class="room-name">The Gallery <em>— photographs</em></h1>
+  </header>
+
+  <main class="label-wrap">
+    <section class="label" aria-live="polite" aria-label="Photo in front of you">
+      <p class="label-count" id="label-count">— / —</p>
+      <h2 class="label-title" id="label-title">Loading the wall</h2>
+      <p class="label-place" id="label-place">&nbsp;</p>
+    </section>
+
+    <nav class="controls" aria-label="Carousel controls">
+      <button class="ctl" id="prev" type="button" aria-label="Show the previous photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="ctl" id="toggle" type="button" aria-label="Pause the turning wall" aria-pressed="false">
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+      </button>
+      <button class="ctl" id="next" type="button" aria-label="Show the next photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <button class="ctl ctl-open" id="open" type="button">Open this photo</button>
+    </nav>
+  </main>
+
+  <p class="hint" id="hint">Drag to turn the wall · click a photo to open it</p>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <figure class="viewer-fig">
+      <img id="viewer-img" alt="" width="1200" height="800">
+      <figcaption>
+        <h2 id="viewer-title" class="viewer-title"></h2>
+        <p id="viewer-place" class="viewer-place"></p>
+        <a class="viewer-link" id="viewer-link" href="./" hidden>Read more <span aria-hidden="true">→</span></a>
+      </figcaption>
+    </figure>
+    <button class="viewer-close" id="viewer-close" type="button" aria-label="Close the photo">×</button>
+  </dialog>
+
+  <noscript><p class="noscript">This gallery needs JavaScript.</p></noscript>
+
+  <script type="module" src="js/carousel.js?v=1"></script>
+</body>
+</html>

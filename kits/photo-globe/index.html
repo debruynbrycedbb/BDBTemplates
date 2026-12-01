@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- CHANGE ME: your site's name and a one-line description -->
+  <title>Photo Globe · Your Name</title>
+  <meta name="description" content="A photography portfolio on a 3D globe: spin the Earth, pick a place and fly down into its photos.">
+  <meta name="theme-color" content="#04080a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=1">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <canvas class="globe" id="globe" aria-hidden="true"></canvas>
+  <div class="tip" id="tip" aria-hidden="true"></div>
+
+  <header class="top">
+    <!-- CHANGE ME: your initials or name -->
+    <a class="brand" href="./" aria-label="Your Name: back to the globe">Y<span>/</span>N</a>
+    <p class="count" id="count">— places · — photos</p>
+  </header>
+
+  <main class="home" id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- CHANGE ME: your own words -->
+      <p class="tag">Photography · Your Name</p>
+      <h1 class="hero-title" id="hero-title">Photos from around the world</h1>
+      <p class="hero-intro">Spin the globe, pick a place and fly down into the photos taken there.</p>
+      <p class="hint">
+        <span class="hint-mouse">Drag to rotate · scroll to zoom</span>
+        <span class="hint-touch">Drag to rotate · pinch to zoom</span>
+      </p>
+    </section>
+
+    <aside class="panel" id="panel" aria-live="polite" aria-label="Selected place">
+      <h2 class="panel-name"><span class="dot" aria-hidden="true"></span><span id="panel-name">—</span></h2>
+      <p class="panel-country" id="panel-country"></p>
+      <p class="panel-desc" id="panel-desc"></p>
+      <button class="cta" type="button" id="panel-open">Open the gallery <span aria-hidden="true">→</span></button>
+    </aside>
+
+    <nav class="strip" aria-label="Places">
+      <ul class="strip-list" id="strip"></ul>
+      <button class="spin" type="button" id="spin" aria-pressed="false" aria-label="Pause the spinning globe">
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>
+      </button>
+    </nav>
+  </main>
+
+  <section class="gallery" id="gallery" aria-labelledby="gallery-title" hidden>
+    <div class="gallery-head">
+      <button class="back" type="button" id="back"><span aria-hidden="true">←</span> Back to Earth</button>
+      <p class="tag" id="gallery-country"></p>
+      <h2 class="gallery-title" id="gallery-title"></h2>
+      <p class="gallery-desc" id="gallery-desc"></p>
+    </div>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <figure class="lb-fig">
+      <img id="lb-img" alt="" width="1200" height="800">
+      <figcaption><span id="lb-title" class="lb-title"></span> <span id="lb-count" class="lb-count"></span></figcaption>
+    </figure>
+    <button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Previous photo">←</button>
+    <button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Next photo">→</button>
+    <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Close the photo">×</button>
+  </dialog>
+
+  <p class="fallback" id="fallback" hidden>This browser can't show the 3D globe. Pick a place from the list below.</p>
+  <noscript><p class="fallback">The globe needs JavaScript.</p></noscript>
+
+  <script type="module" src="js/globe.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rotating Carousel · Site Kits · Bryce de Bruyn</title>
+  <meta name="description" content="Try Rotating Carousel, a curved wall of photos that turns by itself, right in the page, then download a clean kit to rebuild it with your own AI.">
+  <meta name="theme-color" content="#08090b">
+  <meta property="og:title" content="Rotating Carousel · Site Kits · Bryce de Bruyn">
+  <meta property="og:description" content="Try Rotating Carousel, a curved wall of photos that turns by itself, right in the page, then download a clean kit to rebuild it with your own AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/shots/photography-globe.jpg">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <div class="lens" aria-hidden="true"><canvas class="bokeh" data-bokeh></canvas></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hud">
+    <a class="hud__name" href="index.html">Bryce de Bruyn <b>· Site Kits</b></a>
+    <p class="hud__readout" aria-hidden="true"><span data-readout-dist>0.35 m</span><span class="hud__sep">·</span><span data-readout-f>f/1.4</span></p>
+    <nav class="hud__nav" aria-label="Main">
+      <a class="hud__link" href="index.html">Sites</a>
+      <a class="hud__link" href="kits.html">Kits</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <p class="kicker">02 · three.js · 2.5 m</p>
+      <h1 class="page-head__title">Rotating<br><span class="outline">Carousel.</span></h1>
+      <p class="page-head__lede">My photos hang on a curved wall, seen from just behind its centre, turning slowly in front of a snowy mountain range. Drag to spin it, click a photo to see it large.</p>
+    </header>
+
+    <section class="viewer" aria-label="Rotating Carousel, live" data-viewer>
+      <div class="frame" data-focus>
+        <div class="frame__glass">
+          <iframe src="https://debruynbrycedbb.github.io/Rotating-Carousel-/" title="Rotating Carousel, the live site" loading="lazy" allow="fullscreen" allowfullscreen data-frame></iframe>
+          <button class="viewer__veil" type="button" data-veil>
+            <img src="assets/shots/rotating-carousel.jpg?v=2" alt="" width="1200" height="750">
+            <span data-veil-label>Focusing…</span>
+          </button>
+        </div>
+        <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="viewer__bar">
+        <p class="eng viewer__status" data-status>Loading the live site</p>
+        <div class="buttons">
+          <button class="button" type="button" data-fullscreen hidden>Full screen</button>
+          <a class="button button--solid" href="https://debruynbrycedbb.github.io/Rotating-Carousel-/" target="_blank" rel="noopener">Open in a new tab ↗</a>
+        </div>
+      </div>
+      <p class="viewer__note">Live from <span>debruynbrycedbb.github.io</span>. If it stays blank, open it in a new tab.</p>
+    </section>
+
+    <section class="section about" aria-label="About Rotating Carousel">
+      <div>
+        <p class="kicker">What it does</p>
+        <ul><li><b>Turns by itself</b>The wall drifts slowly and stops the moment you touch it, then starts again.</li><li><b>Feels like a room</b>You stand just behind the centre of the curve, so the photos at the sides swing in larger.</li><li><b>Never runs out</b>After the last photo comes the first again, so the wall is endless.</li><li><b>A wall label</b>A small frosted label shows the number, title and place of the photo in front.</li></ul>
+        <p class="kicker" style="margin-top:48px">How I built it</p>
+        <ul><li><b>3D</b>three.js: the photos sit on the inside of a cylinder</li><li><b>Corners</b>rounded corners drawn in a small shader</li><li><b>Code</b>plain HTML, CSS and JavaScript, no build step</li><li><b>Hosting</b>GitHub Pages</li></ul>
+      </div>
+      <aside class="kitcard" aria-labelledby="kit-title">
+        <p class="kicker">The clean kit</p>
+        <h2 id="kit-title">Rebuild Rotating Carousel</h2>
+        <p>The turning curved wall, the wall label, the controls and the photo viewer. With placeholder photos, a ready-made prompt and a step-by-step guide.</p>
+        <p>The kit is the same code as my site. You get placeholder photos and a drawn mountain backdrop instead of my photographs.</p>
+        <div class="buttons"><a class="button button--yellow" href="kits.html#rotating-carousel">Get the kit</a></div>
+      </aside>
+    </section>
+
+    <nav class="section pager" aria-label="Other sites" style="padding-top:0">
+      <a href="photography-globe.html"><span class="eng">← Previous</span><span>Photography Globe</span></a>
+      <a href="infinite-gallery.html"><span class="eng">Next →</span><span>Infinite Gallery</span></a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <p class="eng">Bryce de Bruyn · Barcelona</p>
+    <div class="foot__links">
+      <!-- [TikTok link: add your profile URL here] -->
+      <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
+      <a class="textlink" href="kits.html">Download a kit</a>
+    </div>
+  </footer>
+
+  <script src="js/lens.js?v=2"></script>
+  <script src="js/viewer.js?v=2"></script>
+</body>
+</html>

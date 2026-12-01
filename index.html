@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Site Kits · Copy my sites with AI · Bryce de Bruyn</title>
+  <meta name="description" content="Three websites I built with AI: a photo globe, a turning photo wall and an endless photo space. Try them, then download clean starter files and rebuild them with your own AI.">
+  <meta name="theme-color" content="#08090b">
+  <meta property="og:title" content="Site Kits · Copy my sites with AI · Bryce de Bruyn">
+  <meta property="og:description" content="Three websites I built with AI: a photo globe, a turning photo wall and an endless photo space. Try them, then download clean starter files and rebuild them with your own AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/shots/photography-globe.jpg">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <div class="lens" aria-hidden="true"><canvas class="bokeh" data-bokeh></canvas></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hud">
+    <a class="hud__name" href="index.html">Bryce de Bruyn <b>· Site Kits</b></a>
+    <p class="hud__readout" aria-hidden="true"><span data-readout-dist>0.35 m</span><span class="hud__sep">·</span><span data-readout-f>f/1.4</span></p>
+    <nav class="hud__nav" aria-label="Main">
+      <a class="hud__link" href="index.html" aria-current="page">Sites</a>
+      <a class="hud__link" href="kits.html">Kits</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="hero-title">
+      <div>
+        <p class="kicker">Three websites · three clean kits</p>
+        <h1 class="hero__title" id="hero-title">Copy my sites<br><span class="outline">with</span> <em>AI.</em></h1>
+      </div>
+      <div class="intro__side">
+        <p class="hero__sub">Try the sites I built, then download the clean files and rebuild them as your own</p>
+        <div class="buttons">
+          <a class="button button--yellow" href="kits.html">Pick a kit</a>
+          <a class="button" href="#sites">See the sites</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="viewer viewer--home" aria-label="Photography Globe, live" data-viewer>
+      <div class="frame" data-focus>
+        <div class="frame__glass">
+          <iframe src="https://bdbphotography.site/" title="Photography Globe, the live site" allow="fullscreen" allowfullscreen data-frame></iframe>
+          <button class="viewer__veil" type="button" data-veil>
+            <img src="assets/shots/photography-globe.jpg?v=2" alt="" width="800" height="500">
+            <span data-veil-label>Focusing…</span>
+          </button>
+        </div>
+        <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="viewer__bar">
+        <p class="eng viewer__status"><span class="viewer__no">01</span> · Photography Globe · <span data-status>Loading</span></p>
+        <div class="buttons">
+          <button class="button" type="button" data-fullscreen hidden>Full screen</button>
+          <a class="button" href="https://bdbphotography.site/" target="_blank" rel="noopener">Open in a new tab ↗</a>
+          <a class="button button--solid" href="kits.html#photo-globe">Get the kit</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sites" id="sites" aria-label="More sites">
+      <div class="shots">
+      <article class="shot" aria-labelledby="rotating-carousel-name">
+        <a class="frame" href="rotating-carousel.html" data-focus aria-label="View Rotating Carousel">
+          <span class="frame__glass"><img src="assets/shots/rotating-carousel.jpg?v=2" alt="Rotating Carousel: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
+          <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </a>
+        <div>
+          <p class="kicker">02 · three.js · 2.5 m</p>
+          <h3 class="shot__name" id="rotating-carousel-name">Rotating Carousel</h3>
+          <p class="eng shot__type">A curved wall of photos that turns by itself</p>
+          <p class="shot__text">My photos hang on a curved wall, seen from just behind its centre, turning slowly in front of a snowy mountain range. Drag to spin it, click a photo to see it large.</p>
+          <div class="buttons">
+            <a class="button button--solid" href="rotating-carousel.html">View Rotating Carousel</a>
+            <a class="button" href="kits.html#rotating-carousel">Get the kit</a>
+          </div>
+          <a class="textlink" href="https://debruynbrycedbb.github.io/Rotating-Carousel-/" target="_blank" rel="noopener">Open it in a new tab ↗</a>
+        </div>
+      </article>
+      <article class="shot" aria-labelledby="infinite-gallery-name">
+        <a class="frame" href="infinite-gallery.html" data-focus aria-label="View Infinite Gallery">
+          <span class="frame__glass"><img src="assets/shots/infinite-gallery.jpg?v=2" alt="Infinite Gallery: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
+          <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </a>
+        <div>
+          <p class="kicker">03 · three.js · ∞</p>
+          <h3 class="shot__name" id="infinite-gallery-name">Infinite Gallery</h3>
+          <p class="eng shot__type">An endless 3D space of floating photos</p>
+          <p class="shot__text">Photos float in a black space that never ends. Drag to look around, scroll or pinch to fly deeper, and click any photo to open it.</p>
+          <div class="buttons">
+            <a class="button button--solid" href="infinite-gallery.html">View Infinite Gallery</a>
+            <a class="button" href="kits.html#infinite-gallery">Get the kit</a>
+          </div>
+          <a class="textlink" href="https://debruynbrycedbb.github.io/Infinite-Gallery/" target="_blank" rel="noopener">Open it in a new tab ↗</a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="section__head">
+        <p class="kicker">How it works</p>
+        <h2 class="section__title" id="how-title">Three <span class="outline">steps</span></h2>
+      </div>
+      <ol class="steps">
+        <li><span class="steps__no" aria-hidden="true">01</span><h3>Pick a site</h3><p>Choose the one you want: the globe, the turning wall or the endless space.</p></li>
+        <li><span class="steps__no" aria-hidden="true">02</span><h3>Download the kit</h3><p>A small zip with the working code and placeholder photos. Nothing of mine in it.</p></li>
+        <li><span class="steps__no" aria-hidden="true">03</span><h3>Hand it to your AI</h3><p>Paste the ready-made prompt into Claude, ChatGPT or any AI, add your photos, and make it yours.</p></li>
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="inside-title">
+      <div class="section__head">
+        <p class="kicker">In every kit</p>
+        <h2 class="section__title" id="inside-title">Clean files, <span class="outline">nothing personal</span></h2>
+      </div>
+      <ul class="inside">
+        <li><b>Code</b><span>The working site: plain HTML, CSS and JavaScript. No build step, no accounts.</span></li>
+        <li><b>Photos</b><span>Drawn placeholder images, ready to swap for your own.</span></li>
+        <li><b>Prompt</b><span>Two prompts: one to make the kit yours, one to build it from scratch.</span></li>
+        <li><b>Guide</b><span>A README: run it on your computer, swap the photos, put it online for free.</span></li>
+        <li><b>No tracking</b><span>No analytics, no cookies, no links back to me.</span></li>
+        <li><b>Hosting</b><span>Made for GitHub Pages, which is free.</span></li>
+      </ul>
+    </section>
+
+    <section class="section end" aria-labelledby="end-title">
+      <p class="kicker">∞ · everything in focus</p>
+      <h2 class="section__title" id="end-title">Your <span class="outline">turn.</span></h2>
+      <div class="buttons">
+        <a class="button button--yellow" href="kits.html">Pick a kit</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="eng">Bryce de Bruyn · Barcelona</p>
+    <div class="foot__links">
+      <!-- [TikTok link: add your profile URL here] -->
+      <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
+      <a class="textlink" href="kits.html">Download a kit</a>
+    </div>
+  </footer>
+
+  <script src="js/lens.js?v=2"></script>
+  <script src="js/viewer.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Download a kit · Site Kits · Bryce de Bruyn</title>
+  <meta name="description" content="Pick one of my sites and download a clean starter kit: working code, placeholder photos and a ready-made prompt for your own AI.">
+  <meta name="theme-color" content="#08090b">
+  <meta property="og:title" content="Download a kit · Site Kits · Bryce de Bruyn">
+  <meta property="og:description" content="Pick one of my sites and download a clean starter kit: working code, placeholder photos and a ready-made prompt for your own AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/shots/photography-globe.jpg">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <div class="lens" aria-hidden="true"><canvas class="bokeh" data-bokeh></canvas></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hud">
+    <a class="hud__name" href="index.html">Bryce de Bruyn <b>· Site Kits</b></a>
+    <p class="hud__readout" aria-hidden="true"><span data-readout-dist>0.35 m</span><span class="hud__sep">·</span><span data-readout-f>f/1.4</span></p>
+    <nav class="hud__nav" aria-label="Main">
+      <a class="hud__link" href="index.html">Sites</a>
+      <a class="hud__link" href="kits.html" aria-current="page">Kits</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <p class="kicker">The kits</p>
+      <h1 class="page-head__title">Pick a site<br><span class="outline">to rebuild.</span></h1>
+      <p class="page-head__lede">Each kit is the working site with my photos and details taken out. Download it, give it to your AI with the prompt, and add your own photos.</p>
+    </header>
+
+    <section class="section" style="padding-top:24px" aria-label="Choose a kit">
+      <ul class="picker">
+        <li><button class="pick" type="button" aria-pressed="false" data-pick="photo-globe">
+          <span class="frame"><span class="frame__glass"><img src="assets/shots/photography-globe.jpg?v=2" alt="" width="800" height="500" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+          <span><span class="kicker pick__no">01</span><span class="pick__name">Photography Globe</span><span class="pick__meta" data-meta="photo-globe">Photography portfolio on a 3D Earth</span></span>
+        </button></li>
+        <li><button class="pick" type="button" aria-pressed="false" data-pick="rotating-carousel">
+          <span class="frame"><span class="frame__glass"><img src="assets/shots/rotating-carousel.jpg?v=2" alt="" width="1200" height="750" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+          <span><span class="kicker pick__no">02</span><span class="pick__name">Rotating Carousel</span><span class="pick__meta" data-meta="rotating-carousel">A curved wall of photos that turns by itself</span></span>
+        </button></li>
+        <li><button class="pick" type="button" aria-pressed="false" data-pick="infinite-gallery">
+          <span class="frame"><span class="frame__glass"><img src="assets/shots/infinite-gallery.jpg?v=2" alt="" width="1200" height="750" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+          <span><span class="kicker pick__no">03</span><span class="pick__name">Infinite Gallery</span><span class="pick__meta" data-meta="infinite-gallery">An endless 3D space of floating photos</span></span>
+        </button></li>
+      </ul>
+
+      <article class="kit" id="kit" aria-live="polite" hidden>
+        <div class="kit__grid">
+          <div>
+            <p class="kicker" data-kit-no></p>
+            <h2 class="kit__name" data-kit-name></h2>
+            <p class="kit__lede" data-kit-what></p>
+            <div class="buttons">
+              <a class="button button--yellow" data-kit-zip href="downloads/photo-globe-kit.zip" download>Download the kit</a>
+              <a class="button" data-kit-site href="photography-globe.html">See my version</a>
+            </div>
+            <p class="kit__size" data-kit-size></p>
+            <p class="kit__size" data-kit-note></p>
+            <div class="tree" data-kit-tree aria-label="Files in the kit"></div>
+          </div>
+          <div class="kit__preview">
+            <div class="frame is-locked">
+              <div class="frame__glass"><iframe data-kit-preview title="Preview of the kit" loading="lazy"></iframe></div>
+              <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </div>
+            <p>This is the kit itself, running: what you download is exactly this. Drag it, click it.</p>
+          </div>
+        </div>
+
+        <ol class="howto">
+          <li><div><h3>Download and unzip</h3><p>Click "Download the kit" and double-click the zip. You get one folder with everything in it.</p></div></li>
+          <li><div><h3>Give it to your AI</h3><p>Open Claude, ChatGPT, Gemini or any AI that can read files. Upload the files (or open the folder in an AI coding tool like Claude Code or Cursor), then paste the prompt below and fill in the parts in [square brackets].</p>
+            <div class="prompt">
+              <div class="prompt__bar"><p class="eng">Prompt · make this kit mine</p><button class="copy" type="button" data-copy>Copy the prompt</button></div>
+              <pre data-prompt>Loading the prompt…</pre>
+            </div>
+            <p>The kit's <code>PROMPT.md</code> also has a second prompt to build the site from scratch.</p></div></li>
+          <li><div><h3>Add your photos</h3><p>Drop your photos into the <code>photos</code> folder and let your AI list them in the data file. Tip: remove the location data (GPS) from photos before you publish them.</p></div></li>
+          <li><div><h3>Put it online for free</h3><p>Upload the folder to a free GitHub account and turn on GitHub Pages. The <code>README.md</code> in the kit walks you through every click.</p></div></li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title" style="padding-top:0">
+      <p class="kicker">Questions</p>
+      <h2 class="section__title" id="faq-title" style="margin-bottom:32px">Before <span class="outline">you start</span></h2>
+      <dl class="faq">
+        <div><dt>Do I need to know how to code?</dt><dd>No. Your AI does the editing; you describe what you want and paste what it gives you. The README explains how to see the site on your computer.</dd></div>
+        <div><dt>Which AI should I use?</dt><dd>Any assistant that can read the files you give it. AI coding tools that open a whole folder are the easiest, because they can change the files for you.</dd></div>
+        <div><dt>Is any of your content in the kits?</dt><dd>No. My photos, name, links, analytics and cookie banners are taken out. The photos are drawn placeholders.</dd></div>
+        <div><dt>Can I use it for my own site?</dt><dd>[Licence terms for the kits — to be decided]</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="eng">Bryce de Bruyn · Barcelona</p>
+    <div class="foot__links">
+      <!-- [TikTok link: add your profile URL here] -->
+      <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
+      <a class="textlink" href="kits.html">Download a kit</a>
+    </div>
+  </footer>
+
+  <script>window.KIT_INFO = {"photo-globe": {"name": "Photography Globe", "site": "photography-globe", "no": "01", "what": "A spinning globe with your places, a fly-down gallery for each, and real day and night.", "note": "The kit is a lighter version in plain HTML, CSS and JavaScript with no build step. It keeps the globe, day and night, the markers, the flight down and the galleries, and leaves out the space station and the separate page per place."}, "rotating-carousel": {"name": "Rotating Carousel", "site": "rotating-carousel", "no": "02", "what": "The turning curved wall, the wall label, the controls and the photo viewer.", "note": "The kit is the same code as my site. You get placeholder photos and a drawn mountain backdrop instead of my photographs."}, "infinite-gallery": {"name": "Infinite Gallery", "site": "infinite-gallery", "no": "03", "what": "The endless photo space, the fly-in, the controls and the photo viewer.", "note": "The kit is the same code as my site, with placeholder photos instead of mine."}};</script>
+  <script src="js/kits-data.js?v=2"></script>
+  <script src="js/lens.js?v=2"></script>
+  <script src="js/kits.js?v=2"></script>
+</body>
+</html>
