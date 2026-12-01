@@ -6,15 +6,38 @@
   <title>Download a kit · Site Kits · Bryce de Bruyn</title>
   <meta name="description" content="Pick one of my sites and download a clean starter kit: working code, placeholder photos and a ready-made prompt for your own AI.">
   <meta name="theme-color" content="#08090b">
+  <!-- Google tag (GTM-59LNHCG3), Consent Mode v2.
+       Starts with cookies off: Google only gets anonymous, cookieless pings.
+       "Accept" in the bar (js/consent.js) turns analytics cookies on. Ad storage stays off. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('sitekits-analytics') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-59LNHCG3"></script>
+  <script>
+    gtag('js', new Date());
+  </script>
   <meta property="og:title" content="Download a kit · Site Kits · Bryce de Bruyn">
   <meta property="og:description" content="Pick one of my sites and download a clean starter kit: working code, placeholder photos and a ready-made prompt for your own AI.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/shots/photography-globe.jpg">
-  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to the content</a>
@@ -40,15 +63,15 @@
     <section class="section" style="padding-top:24px" aria-label="Choose a kit">
       <ul class="picker">
         <li><button class="pick" type="button" aria-pressed="false" data-pick="photo-globe">
-          <span class="frame"><span class="frame__glass"><img src="assets/shots/photography-globe.jpg?v=3" alt="" width="800" height="500" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+          <span class="frame"><span class="frame__glass"><img src="assets/shots/photography-globe.jpg?v=4" alt="" width="800" height="500" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
           <span><span class="kicker pick__no">01</span><span class="pick__name">Photography Globe</span><span class="pick__meta" data-meta="photo-globe">Photography portfolio on a 3D Earth</span></span>
         </button></li>
         <li><button class="pick" type="button" aria-pressed="false" data-pick="rotating-carousel">
-          <span class="frame"><span class="frame__glass"><img src="assets/shots/rotating-carousel.jpg?v=3" alt="" width="1200" height="750" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+          <span class="frame"><span class="frame__glass"><img src="assets/shots/rotating-carousel.jpg?v=4" alt="" width="1200" height="750" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
           <span><span class="kicker pick__no">02</span><span class="pick__name">Rotating Carousel</span><span class="pick__meta" data-meta="rotating-carousel">A curved wall of photos that turns by itself</span></span>
         </button></li>
         <li><button class="pick" type="button" aria-pressed="false" data-pick="infinite-gallery">
-          <span class="frame"><span class="frame__glass"><img src="assets/shots/infinite-gallery.jpg?v=3" alt="" width="1200" height="750" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+          <span class="frame"><span class="frame__glass"><img src="assets/shots/infinite-gallery.jpg?v=4" alt="" width="1200" height="750" loading="lazy" decoding="async"></span><span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
           <span><span class="kicker pick__no">03</span><span class="pick__name">Infinite Gallery</span><span class="pick__meta" data-meta="infinite-gallery">An endless 3D space of floating photos</span></span>
         </button></li>
       </ul>
@@ -108,12 +131,15 @@
       <!-- [TikTok link: add your profile URL here] -->
       <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
       <a class="textlink" href="kits.html">Download a kit</a>
+      <a class="textlink" href="privacy.html">Privacy &amp; cookies</a>
+      <button class="textlink foot__consent" type="button" data-consent-open>Cookie settings</button>
     </div>
   </footer>
 
   <script>window.KIT_INFO = {"photo-globe": {"name": "Photography Globe", "site": "photography-globe", "no": "01", "what": "A spinning globe with your places, a fly-down gallery for each, and real day and night.", "note": "The kit is a lighter version in plain HTML, CSS and JavaScript with no build step. It keeps the globe, day and night, the markers, the flight down and the galleries, and leaves out the space station and the separate page per place."}, "rotating-carousel": {"name": "Rotating Carousel", "site": "rotating-carousel", "no": "02", "what": "The turning curved wall, the wall label, the controls and the photo viewer.", "note": "The kit is the same code as my site. You get placeholder photos and a drawn mountain backdrop instead of my photographs."}, "infinite-gallery": {"name": "Infinite Gallery", "site": "infinite-gallery", "no": "03", "what": "The endless photo space, the fly-in, the controls and the photo viewer.", "note": "The kit is the same code as my site, with placeholder photos instead of mine."}};</script>
-  <script src="js/kits-data.js?v=3"></script>
-  <script src="js/lens.js?v=3"></script>
-  <script src="js/kits.js?v=3"></script>
+  <script src="js/kits-data.js?v=4"></script>
+  <script src="js/lens.js?v=4"></script>
+  <script src="js/consent.js?v=4"></script>
+  <script src="js/kits.js?v=4"></script>
 </body>
 </html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Privacy &amp; cookies · Site Kits · Bryce de Bruyn</title>
+  <meta name="description" content="How Site Kits uses cookies and Google Analytics, and your rights under the GDPR.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#08090b">
+  <!-- Google tag (GTM-59LNHCG3), Consent Mode v2.
+       Starts with cookies off: Google only gets anonymous, cookieless pings.
+       "Accept" in the bar (js/consent.js) turns analytics cookies on. Ad storage stays off. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('sitekits-analytics') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-59LNHCG3"></script>
+  <script>
+    gtag('js', new Date());
+  </script>
+  <meta property="og:title" content="Photography Globe · Site Kits · Bryce de Bruyn">
+  <meta property="og:description" content="Try Photography Globe, photography portfolio on a 3d earth, right in the page, then download a clean kit to rebuild it with your own AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/shots/photography-globe.jpg">
+  <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <div class="lens" aria-hidden="true"><canvas class="bokeh" data-bokeh></canvas></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hud">
+    <a class="hud__name" href="index.html">Bryce de Bruyn <b>· Site Kits</b></a>
+    <p class="hud__readout" aria-hidden="true"><span data-readout-dist>0.35 m</span><span class="hud__sep">·</span><span data-readout-f>f/1.4</span></p>
+    <nav class="hud__nav" aria-label="Main">
+      <a class="hud__link" href="index.html">Sites</a>
+      <a class="hud__link" href="kits.html">Kits</a>
+    </nav>
+  </header>
+
+  <main id="main" class="legal">
+    <p class="kicker">Privacy &amp; cookies</p>
+    <h1>How this site<br><span class="outline">uses your data.</span></h1>
+    <p class="legal__date">Last updated 1 December 2026</p>
+
+    <h2>Who is responsible</h2>
+    <p>Site Kits is my personal site where you can try three of my websites and download starter kits to rebuild them. I, Bryce de Bruyn (Barcelona, Spain), am the data controller for it. For any question about your data, email me at <a href="mailto:debruynbryce2001@gmail.com">debruynbryce2001@gmail.com</a>.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>I use Google Analytics 4 to count visits and see which sites and kits people look at. Nothing is used for advertising or to build a profile of you.</li>
+      <li>Until you choose, and if you press <strong>Accept only essential cookies</strong>, Google Analytics runs <strong>without cookies</strong>: it only receives anonymous visit counts that cannot recognise you or link your visits together.</li>
+      <li>If you press <strong>Accept</strong>, Google Analytics may also set its cookies, so repeat visits can be counted.</li>
+      <li>You can change your choice at any time with the button below or “Cookie settings” at the bottom of every page.</li>
+      <li>The kits you download contain no analytics.</li>
+    </ul>
+
+    <h2>Google Analytics</h2>
+    <p>Every visit loads Google Analytics 4 through the Google tag, using Google Consent Mode.</p>
+    <p><strong>Without consent (before you choose, or “Accept only essential cookies”):</strong> no cookies are set or read. Google receives anonymous signals (“cookieless pings”) that a page was viewed or something was clicked, with the page, time, approximate country and city, and your device and browser type, but no ID that recognises you or connects one visit to another. Google uses them only to estimate visitor totals.</p>
+    <p><strong>With consent (“Accept”):</strong> Google Analytics also sets the cookies listed below. It then collects usage data such as the pages viewed, how far you scroll, how long you stay, which kits you download, the website that sent you here, your approximate location (country and city, derived from your IP address), and your device, browser, operating system and screen size. Its cookies give your browser a random ID so repeat visits can be counted.</p>
+    <p>Google Analytics 4 does not log or store IP addresses. Nothing is used for advertising: this site always tells Google that ad storage, ad user data and ad personalisation are refused.</p>
+    <p><strong>Legal basis:</strong> for analytics cookies, your consent (Article 6(1)(a) GDPR and Article 22.2 of the Spanish LSSI). You can withdraw it at any time; this does not affect anything processed before you withdrew it. For the anonymous counts without cookies, my legitimate interest in knowing how many people visit (Article 6(1)(f) GDPR). You can object to it by emailing me, or block it with a browser content blocker.</p>
+    <p><strong>Who receives the data:</strong> Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland) processes the data for me as a processor. Data may be transferred to Google LLC in the United States, which is certified under the EU–US Data Privacy Framework; Google’s standard contractual clauses also apply. More: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data from sites that use its services</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s privacy policy</a>.</p>
+    <p><strong>How long it is kept:</strong> Google Analytics keeps visit-level data for 14 months; after that only totals remain.</p>
+
+    <h2>Cookies and storage used</h2>
+    <div class="legal__table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Purpose</th><th scope="col">Kept for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Name"><code>sitekits-analytics</code></td><td data-label="Type">Essential, local storage in your browser</td><td data-label="Purpose">Remembers your cookie choice so the bar doesn’t ask again on every visit. Never sent anywhere.</td><td data-label="Kept for">Until you clear your browser data or change your choice</td></tr>
+          <tr><td data-label="Name"><code>_ga</code></td><td data-label="Type">Analytics cookie (Google), only after Accept</td><td data-label="Purpose">Tells visits from different browsers apart with a random ID.</td><td data-label="Kept for">2 years</td></tr>
+          <tr><td data-label="Name"><code>_ga_&lt;ID&gt;</code></td><td data-label="Type">Analytics cookie (Google), only after Accept</td><td data-label="Purpose">Keeps track of your current visit (session).</td><td data-label="Kept for">2 years</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>When you choose “Accept only essential cookies” after having accepted, the site deletes the <code>_ga</code> cookies it can reach. You can also delete cookies in your browser settings at any time.</p>
+
+    <h2>Change your choice</h2>
+    <p>Open the cookie bar again to accept or refuse analytics cookies.</p>
+    <button class="button" type="button" data-consent-open>Cookie settings</button>
+
+    <h2>Other services this site uses</h2>
+    <ul>
+      <li><strong>Hosting:</strong> the site is hosted on GitHub Pages (GitHub, Inc.). Like any web server, GitHub receives your IP address to deliver the pages and may log it for security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub’s privacy statement</a>.</li>
+      <li><strong>Fonts:</strong> the typefaces are loaded from Google Fonts, so your browser sends your IP address to Google to download them. Google Fonts does not set cookies. See the <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">Google Fonts privacy FAQ</a>.</li>
+      <li><strong>The live sites:</strong> the page of each site shows that site running inside the page. Each one is its own website with its own privacy notice where it uses analytics.</li>
+      <li><strong>The kit preview:</strong> the Photography Globe kit loads its 3D library (three.js) from jsDelivr, which receives your IP address to deliver it. See <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" target="_blank" rel="noopener">jsDelivr’s privacy policy</a>.</li>
+    </ul>
+    <p>The legal basis for hosting, fonts and libraries is my legitimate interest in showing the site to you securely and correctly (Article 6(1)(f) GDPR).</p>
+
+    <h2>Your rights</h2>
+    <p>Under the GDPR you have the right to access your data, have it corrected or deleted, restrict or object to its use, receive it in a portable format, and withdraw your consent at any time. Because Google Analytics only uses a random ID, I usually cannot link the data to you personally; email me and I’ll do what I can.</p>
+    <p>You can also complain to a data protection authority. In Spain that is the <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos (AEPD)</a>, or you can contact the authority in the EU country where you live.</p>
+
+    <h2>Changes</h2>
+    <p>If I change how this site uses data, I’ll update this page and the date at the top.</p>
+  </main>
+
+  <footer class="foot">
+    <p class="eng">Bryce de Bruyn · Barcelona</p>
+    <div class="foot__links">
+      <!-- [TikTok link: add your profile URL here] -->
+      <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
+      <a class="textlink" href="kits.html">Download a kit</a>
+      <a class="textlink" href="privacy.html">Privacy &amp; cookies</a>
+      <button class="textlink foot__consent" type="button" data-consent-open>Cookie settings</button>
+    </div>
+  </footer>
+
+  <script src="js/lens.js?v=4"></script>
+  <script src="js/consent.js?v=4"></script>
+</body>
+</html>

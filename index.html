@@ -6,15 +6,38 @@
   <title>Site Kits · Copy my sites with AI · Bryce de Bruyn</title>
   <meta name="description" content="Three websites I built with AI: a photo globe, a turning photo wall and an endless photo space. Try them, then download clean starter files and rebuild them with your own AI.">
   <meta name="theme-color" content="#08090b">
+  <!-- Google tag (GTM-59LNHCG3), Consent Mode v2.
+       Starts with cookies off: Google only gets anonymous, cookieless pings.
+       "Accept" in the bar (js/consent.js) turns analytics cookies on. Ad storage stays off. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('sitekits-analytics') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-59LNHCG3"></script>
+  <script>
+    gtag('js', new Date());
+  </script>
   <meta property="og:title" content="Site Kits · Copy my sites with AI · Bryce de Bruyn">
   <meta property="og:description" content="Three websites I built with AI: a photo globe, a turning photo wall and an endless photo space. Try them, then download clean starter files and rebuild them with your own AI.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/shots/photography-globe.jpg">
-  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to the content</a>
@@ -49,7 +72,7 @@
       <div class="shots">
       <article class="shot" aria-labelledby="photography-globe-name">
         <a class="frame" href="photography-globe.html" aria-label="View Photography Globe">
-          <span class="frame__glass"><img src="assets/shots/photography-globe.jpg?v=3" alt="Photography Globe: the opening screen" width="800" height="500" decoding="async"></span>
+          <span class="frame__glass"><img src="assets/shots/photography-globe.jpg?v=4" alt="Photography Globe: the opening screen" width="800" height="500" decoding="async"></span>
           <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         </a>
         <div>
@@ -66,7 +89,7 @@
       </article>
       <article class="shot" aria-labelledby="rotating-carousel-name">
         <a class="frame" href="rotating-carousel.html" data-focus aria-label="View Rotating Carousel">
-          <span class="frame__glass"><img src="assets/shots/rotating-carousel.jpg?v=3" alt="Rotating Carousel: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
+          <span class="frame__glass"><img src="assets/shots/rotating-carousel.jpg?v=4" alt="Rotating Carousel: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
           <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         </a>
         <div>
@@ -83,7 +106,7 @@
       </article>
       <article class="shot" aria-labelledby="infinite-gallery-name">
         <a class="frame" href="infinite-gallery.html" data-focus aria-label="View Infinite Gallery">
-          <span class="frame__glass"><img src="assets/shots/infinite-gallery.jpg?v=3" alt="Infinite Gallery: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
+          <span class="frame__glass"><img src="assets/shots/infinite-gallery.jpg?v=4" alt="Infinite Gallery: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
           <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         </a>
         <div>
@@ -143,9 +166,12 @@
       <!-- [TikTok link: add your profile URL here] -->
       <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
       <a class="textlink" href="kits.html">Download a kit</a>
+      <a class="textlink" href="privacy.html">Privacy &amp; cookies</a>
+      <button class="textlink foot__consent" type="button" data-consent-open>Cookie settings</button>
     </div>
   </footer>
 
-  <script src="js/lens.js?v=3"></script>
+  <script src="js/lens.js?v=4"></script>
+  <script src="js/consent.js?v=4"></script>
 </body>
 </html>

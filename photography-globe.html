@@ -6,15 +6,38 @@
   <title>Photography Globe · Site Kits · Bryce de Bruyn</title>
   <meta name="description" content="Try Photography Globe, photography portfolio on a 3d earth, right in the page, then download a clean kit to rebuild it with your own AI.">
   <meta name="theme-color" content="#08090b">
+  <!-- Google tag (GTM-59LNHCG3), Consent Mode v2.
+       Starts with cookies off: Google only gets anonymous, cookieless pings.
+       "Accept" in the bar (js/consent.js) turns analytics cookies on. Ad storage stays off. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('sitekits-analytics') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-59LNHCG3"></script>
+  <script>
+    gtag('js', new Date());
+  </script>
   <meta property="og:title" content="Photography Globe · Site Kits · Bryce de Bruyn">
   <meta property="og:description" content="Try Photography Globe, photography portfolio on a 3d earth, right in the page, then download a clean kit to rebuild it with your own AI.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/shots/photography-globe.jpg">
-  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to the content</a>
@@ -42,7 +65,7 @@
         <div class="frame__glass">
           <iframe src="https://bdbphotography.site/" title="Photography Globe, the live site" loading="lazy" allow="fullscreen" allowfullscreen data-frame></iframe>
           <button class="viewer__veil" type="button" data-veil>
-            <img src="assets/shots/photography-globe.jpg?v=3" alt="" width="800" height="500">
+            <img src="assets/shots/photography-globe.jpg?v=4" alt="" width="800" height="500">
             <span data-veil-label>Focusing…</span>
           </button>
         </div>
@@ -86,10 +109,13 @@
       <!-- [TikTok link: add your profile URL here] -->
       <a class="textlink" href="https://bdbcloud.site/" target="_blank" rel="noopener">More of my work ↗</a>
       <a class="textlink" href="kits.html">Download a kit</a>
+      <a class="textlink" href="privacy.html">Privacy &amp; cookies</a>
+      <button class="textlink foot__consent" type="button" data-consent-open>Cookie settings</button>
     </div>
   </footer>
 
-  <script src="js/lens.js?v=3"></script>
-  <script src="js/viewer.js?v=3"></script>
+  <script src="js/lens.js?v=4"></script>
+  <script src="js/consent.js?v=4"></script>
+  <script src="js/viewer.js?v=4"></script>
 </body>
 </html>
