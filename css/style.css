@@ -159,15 +159,13 @@ main, .foot { position: relative; z-index: 2; }
 .hero__sub { margin: 0; max-width: 42ch; font: 400 11.5px/1.8 var(--engrave); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
 .intro__side .buttons { margin-top: 18px; }
 
-/* The live globe right under the intro. */
-.viewer.viewer--home .frame__glass { aspect-ratio: auto; height: clamp(420px, calc(100svh - 300px), 760px); }
 .viewer__no { color: var(--yellow); }
 
 /* ------------------------------------------------------------ section heads */
 
 .section { max-width: var(--wrap); margin: 0 auto; padding: 64px var(--gutter); }
 .section__head { margin-bottom: 36px; }
-.section--sites { padding-top: 56px; }
+.section--sites { padding-top: 32px; }
 .section__title {
   margin: 14px 0 0;
   font-family: var(--sans); font-style: normal; font-weight: 800; text-transform: uppercase;
@@ -341,12 +339,11 @@ a.frame:hover .frame__glass img { transform: scale(1.02); }
   .hud__nav { gap: 18px; }
   .hud__name b { display: none; }
   .section { padding: 48px var(--gutter); }
-  .section--sites { padding-top: 44px; }
+  .section--sites { padding-top: 28px; }
   .intro { grid-template-columns: 1fr; padding: 76px var(--gutter) 18px; gap: 14px; }
   .intro .kicker { margin-bottom: 10px; }
   .hero__title { font-size: clamp(38px, 11vw, 64px); }
   .intro__side .buttons { margin-top: 14px; }
-  .viewer.viewer--home .frame__glass { aspect-ratio: auto; height: 68svh; max-height: none; }
   .shots { gap: 64px; }
   .shot { grid-template-columns: 1fr; gap: 28px; }
   .shot:nth-child(even) .frame { order: 0; }

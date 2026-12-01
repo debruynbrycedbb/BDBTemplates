@@ -10,11 +10,11 @@
   <meta property="og:description" content="Three websites I built with AI: a photo globe, a turning photo wall and an endless photo space. Try them, then download clean starter files and rebuild them with your own AI.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/shots/photography-globe.jpg">
-  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to the content</a>
@@ -45,32 +45,28 @@
       </div>
     </section>
 
-    <section class="viewer viewer--home" aria-label="Photography Globe, live" data-viewer>
-      <div class="frame" data-focus>
-        <div class="frame__glass">
-          <iframe src="https://bdbphotography.site/" title="Photography Globe, the live site" allow="fullscreen" allowfullscreen data-frame></iframe>
-          <button class="viewer__veil" type="button" data-veil>
-            <img src="assets/shots/photography-globe.jpg?v=2" alt="" width="800" height="500">
-            <span data-veil-label>Focusing…</span>
-          </button>
-        </div>
-        <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      </div>
-      <div class="viewer__bar">
-        <p class="eng viewer__status"><span class="viewer__no">01</span> · Photography Globe · <span data-status>Loading</span></p>
-        <div class="buttons">
-          <button class="button" type="button" data-fullscreen hidden>Full screen</button>
-          <a class="button" href="https://bdbphotography.site/" target="_blank" rel="noopener">Open in a new tab ↗</a>
-          <a class="button button--solid" href="kits.html#photo-globe">Get the kit</a>
-        </div>
-      </div>
-    </section>
-
     <section class="section section--sites" id="sites" aria-label="More sites">
       <div class="shots">
+      <article class="shot" aria-labelledby="photography-globe-name">
+        <a class="frame" href="photography-globe.html" data-focus aria-label="View Photography Globe">
+          <span class="frame__glass"><img src="assets/shots/photography-globe.jpg?v=3" alt="Photography Globe: the opening screen" width="800" height="500" decoding="async"></span>
+          <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </a>
+        <div>
+          <p class="kicker">01 · three.js · 0.8 m</p>
+          <h3 class="shot__name" id="photography-globe-name">Photography Globe</h3>
+          <p class="eng shot__type">Photography portfolio on a 3D Earth</p>
+          <p class="shot__text">My travel photos pinned to a spinning globe. Pick a place and the camera flies down through the clouds into its gallery, while day and night follow the real Sun.</p>
+          <div class="buttons">
+            <a class="button button--solid" href="photography-globe.html">View Photography Globe</a>
+            <a class="button" href="kits.html#photo-globe">Get the kit</a>
+          </div>
+          <a class="textlink" href="https://bdbphotography.site/" target="_blank" rel="noopener">Open it in a new tab ↗</a>
+        </div>
+      </article>
       <article class="shot" aria-labelledby="rotating-carousel-name">
         <a class="frame" href="rotating-carousel.html" data-focus aria-label="View Rotating Carousel">
-          <span class="frame__glass"><img src="assets/shots/rotating-carousel.jpg?v=2" alt="Rotating Carousel: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
+          <span class="frame__glass"><img src="assets/shots/rotating-carousel.jpg?v=3" alt="Rotating Carousel: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
           <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         </a>
         <div>
@@ -87,7 +83,7 @@
       </article>
       <article class="shot" aria-labelledby="infinite-gallery-name">
         <a class="frame" href="infinite-gallery.html" data-focus aria-label="View Infinite Gallery">
-          <span class="frame__glass"><img src="assets/shots/infinite-gallery.jpg?v=2" alt="Infinite Gallery: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
+          <span class="frame__glass"><img src="assets/shots/infinite-gallery.jpg?v=3" alt="Infinite Gallery: the opening screen" width="1200" height="750" loading="lazy" decoding="async"></span>
           <span class="af" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         </a>
         <div>
@@ -150,7 +146,6 @@
     </div>
   </footer>
 
-  <script src="js/lens.js?v=2"></script>
-  <script src="js/viewer.js?v=2"></script>
+  <script src="js/lens.js?v=3"></script>
 </body>
 </html>
